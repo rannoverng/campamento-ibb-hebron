@@ -1,22 +1,11 @@
-# Laravel
 /vendor
 /node_modules
-/public/storage
-/storage/*.key
 .env
 .env.*
-.phpunit.result.cache
-
-# Docker
-*.pid
-
-# Logs
-*.log
-
-# IDE
-.vscode/
-.idea/
-
-# OS
+/storage/*.key
+/storage/logs
+/storage/framework
+/bootstrap/cache
+.idea
+.vscode
 .DS_Store
-Thumbs.db

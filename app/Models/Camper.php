@@ -2,10 +2,12 @@
 
 namespace App\Models;
 
+use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
 
 class Camper extends Model
-{
+{   
+    use HasFactory;
     protected $fillable = [
         'church_id','dni','first_name','last_name','birth_date','sex',
         'believer','education_level','phone','notes'
